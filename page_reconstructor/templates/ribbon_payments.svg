@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 395.0 64.0" preserveAspectRatio="none">
+  <defs>
+    <clipPath id="ribClip">
+      <rect x="0" y="0" width="395.0" height="64.0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ribClip)">
+    <!-- Gray right banner background -->
+    <rect x="0" y="0" width="395.0" height="64.0" fill="#d5d4d6"/>
+    <!-- Gold curved swoosh -->
+    <path d="M 0,0 L 146,0 C 102,14 78,40 72,64 L 0,64 Z" fill="#f9b20c"/>
+    <!-- Teal convex icon block -->
+    <path d="M 0,0 L 66,0 C 82,18 82,46 58,64 L 0,64 Z" fill="#0e967e"/>
+  </g>
+  <g transform="translate(8, 5)">
+    
+    <g fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Angled banknote -->
+      <polygon points="24,6 37,16 24,29 11,18"/>
+      <circle cx="24" cy="17.5" r="3.2"/>
+      <!-- Top hand holding note from right -->
+      <path d="M 45,10 L 45,22 L 40,22 L 40,10 Z"/>
+      <path d="M 40,12 L 32,12 C 29,12 27,14 27,16 L 34,16"/>
+      <path d="M 40,20 L 31,22 C 29,22.5 27,21 26,19"/>
+      <!-- Bottom receiving palm from left -->
+      <path d="M 7,36 L 12,36 L 12,48 L 7,48 Z"/>
+      <path d="M 12,38 L 21,38 C 24,38 26,39.5 27,41 L 34,41 C 36.5,41 38,42.5 37,44.5 L 28,48.5 C 25,49.5 22,49.5 19,48.5 L 12,46"/>
+      <line x1="21" y1="42" x2="29" y2="42"/>
+    </g>
+  </g>
+</svg>

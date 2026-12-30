@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 395.0 64.0" preserveAspectRatio="none">
+  <defs>
+    <clipPath id="ribClip">
+      <rect x="0" y="0" width="395.0" height="64.0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ribClip)">
+    <!-- Gray right banner background -->
+    <rect x="0" y="0" width="395.0" height="64.0" fill="#d5d4d6"/>
+    <!-- Gold curved swoosh -->
+    <path d="M 0,0 L 146,0 C 102,14 78,40 72,64 L 0,64 Z" fill="#f9b20c"/>
+    <!-- Teal convex icon block -->
+    <path d="M 0,0 L 66,0 C 82,18 82,46 58,64 L 0,64 Z" fill="#0e967e"/>
+  </g>
+  <g transform="translate(8, 5)">
+    
+    <g fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Globe circle -->
+      <circle cx="24" cy="31" r="17"/>
+      <!-- Continents inside globe -->
+      <path d="M 12,21 C 16,22 18,26 17,30 C 16,34 21,36 20,41 C 19,44 17,46 15,46"/>
+      <path d="M 27,31 C 30,31 33,34 32,39 C 31,42 29,45 27,47"/>
+      <path d="M 8,30 C 11,31 13,34 12,38"/>
+      <!-- Top-right overlapping screen/chat bubble with digital icon -->
+      <path d="M 26,8 L 45,8 C 47,8 48,9 48,11 L 48,25 C 48,27 47,28 45,28 L 34,28 L 30,32 L 30,28 L 26,28 C 24,28 23,27 23,25 L 23,11 C 23,9 24,8 26,8 Z" fill="#0e967e"/>
+      <rect x="28" y="13" width="5.5" height="9.5" rx="2.7"/>
+      <rect x="37" y="13" width="5.5" height="9.5" rx="2.7"/>
+    </g>
+  </g>
+</svg>

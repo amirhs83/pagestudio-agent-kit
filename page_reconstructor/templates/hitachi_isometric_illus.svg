@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 205">
+  <defs>
+    <radialGradient id="discGrad" cx="46%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#8b84a1"/>
+      <stop offset="60%" stop-color="#6b6582"/>
+      <stop offset="100%" stop-color="#4e4863"/>
+    </radialGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#222a66"/>
+      <stop offset="100%" stop-color="#141840"/>
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60d5ff"/>
+      <stop offset="100%" stop-color="#2b6be6"/>
+    </linearGradient>
+    <linearGradient id="floatCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#bfdbfe" stop-opacity="0.72"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#1e1b33" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Soft translucent floating data card peeking behind right side of tablet -->
+  <g transform="translate(178, 82)">
+    <polygon points="0,8 48,28 66,52 18,32" fill="url(#floatCard)" stroke="#cbd5e1" stroke-width="1"/>
+    <line x1="12" y1="18" x2="36" y2="28" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="17" y1="24" x2="46" y2="36" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="22" y1="30" x2="44" y2="39" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Isometric circular slate-purple platform disc -->
+  <ellipse cx="116" cy="144" rx="95" ry="49" fill="url(#discGrad)" filter="url(#softShadow)"/>
+  <ellipse cx="116" cy="141" rx="93" ry="46.5" fill="none" stroke="#9d97b3" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <!-- Floor shadows under tablet & people -->
+  <ellipse cx="154" cy="158" rx="44" ry="13" fill="#2e2940" fill-opacity="0.34" transform="rotate(24 154 158)"/>
+  <ellipse cx="90" cy="166" rx="22" ry="9" fill="#262138" fill-opacity="0.38"/>
+
+  <!-- Isometric upright tablet/smartphone -->
+  <g>
+    <!-- Outer silver/white 3D bezel thickness -->
+    <polygon points="124,14 130,11 196,42 196,174 190,178 124,145" fill="#cbd5e1"/>
+    <!-- Front white bezel face -->
+    <polygon points="124,14 190,45 190,178 124,145" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+    <!-- Top speaker slot -->
+    <line x1="150" y1="32" x2="164" y2="38.5" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Deep navy display screen -->
+    <polygon points="128,25 186,52 186,169 128,141" fill="url(#screenGrad)"/>
+
+    <!-- Screen UI: subtle grid lines -->
+    <g stroke="#3b4d9b" stroke-width="0.7" stroke-opacity="0.55">
+      <line x1="133" y1="54" x2="181" y2="76"/>
+      <line x1="133" y1="74" x2="181" y2="96"/>
+      <line x1="133" y1="94" x2="181" y2="116"/>
+      <line x1="133" y1="114" x2="181" y2="136"/>
+    </g>
+
+    <!-- Screen UI: glowing cyan wave line chart -->
+    <polyline points="134,82 143,72 152,86 162,76 171,94 180,83"
+              fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="143" cy="72" r="2.2" fill="#7dd3fc"/>
+    <circle cx="162" cy="76" r="2.2" fill="#7dd3fc"/>
+    <circle cx="180" cy="83" r="2.2" fill="#7dd3fc"/>
+
+    <!-- Screen UI: isometric bar chart along lower section -->
+    <g fill="url(#cyanBar)">
+      <polygon points="135,127 140,129.5 140,115 135,112.5"/>
+      <polygon points="143,131 148,133.5 148,108 143,105.5"/>
+      <polygon points="151,135 156,137.5 156,118 151,115.5"/>
+      <polygon points="159,139 164,141.5 164,111 159,108.5"/>
+      <polygon points="167,143 172,145.5 172,122 167,119.5"/>
+      <polygon points="175,147 180,149.5 180,116 175,113.5"/>
+    </g>
+    <!-- Screen header pills -->
+    <line x1="134" y1="40" x2="156" y2="50" stroke="#60a5fa" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="134" y1="46" x2="148" y2="52.5" stroke="#818cf8" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Back Businessman (pointing right arm at the screen) -->
+  <g>
+    <!-- Legs -->
+    <path d="M 99,115 L 97,146 L 103,147 L 106,116 Z" fill="#1e2758"/>
+    <path d="M 106,116 L 109,144 L 115,143 L 112,114 Z" fill="#25306b"/>
+    <!-- Shoes -->
+    <ellipse cx="101" cy="147.5" rx="4.5" ry="2.2" fill="#111633"/>
+    <ellipse cx="113" cy="144" rx="4.5" ry="2.2" fill="#111633"/>
+    <!-- Suit Torso -->
+    <path d="M 96,80 C 98,74 111,74 114,81 L 114,116 L 97,116 Z" fill="#3a4a9e"/>
+    <!-- White shirt V-neck & tie -->
+    <polygon points="103,76 109,76 106,90" fill="#f1f5f9"/>
+    <polygon points="105.5,79 107,79 106.5,89 105,89" fill="#1d4ed8"/>
+    <!-- Extended right arm pointing to tablet chart -->
+    <path d="M 111,81 L 143,87 L 143,92 L 111,89 Z" fill="#3a4a9e"/>
+    <circle cx="145" cy="89.5" r="2.6" fill="#e8b89a"/>
+    <!-- Head & Hair -->
+    <circle cx="104" cy="67" r="7.5" fill="#eab99a"/>
+    <path d="M 96.5,66 C 96.5,58 109,57 111,64 C 107,62 101,63 97,68 Z" fill="#6b4c3b"/>
+  </g>
+
+  <!-- Front Businessman (standing in foreground holding dark briefcase) -->
+  <g>
+    <!-- Dark briefcase -->
+    <polygon points="99,129 114,123 114,142 99,149" fill="#1d244d" stroke="#313b73" stroke-width="0.9"/>
+    <path d="M 104,126 L 104,122 L 109,120 L 109,124" fill="none" stroke="#1d244d" stroke-width="1.6"/>
+    <!-- Legs -->
+    <path d="M 80,130 L 79,164 L 85,165 L 87,131 Z" fill="#1b2250"/>
+    <path d="M 88,131 L 91,163 L 97,162 L 95,129 Z" fill="#242e66"/>
+    <!-- Shoes -->
+    <ellipse cx="83" cy="166" rx="5" ry="2.4" fill="#0f1430"/>
+    <ellipse cx="95" cy="163" rx="5" ry="2.4" fill="#0f1430"/>
+    <!-- Suit Jacket -->
+    <path d="M 75,92 C 77,85 95,85 97,93 L 97,132 L 77,132 Z" fill="#4456b2"/>
+    <!-- Jacket lapel shading -->
+    <path d="M 75,92 L 82,129 L 77,132 Z" fill="#364699"/>
+    <!-- Left arm down -->
+    <path d="M 76,94 L 74,122 L 80,122 L 82,95 Z" fill="#4c60bf"/>
+    <!-- Right arm holding briefcase -->
+    <path d="M 94,95 L 102,124 L 96,126 L 90,97 Z" fill="#3a4a9e"/>
+    <!-- Head & Hair -->
+    <circle cx="87" cy="79" r="8" fill="#eab99a"/>
+    <path d="M 79,78 C 79,70 92,69 95,76 C 90,74 84,75 80,80 Z" fill="#5c4033"/>
+  </g>
+</svg>

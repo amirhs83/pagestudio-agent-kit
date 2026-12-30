@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --ps-bg: #f8fafc;
+  --ps-surface: #ffffff;
+  --ps-surface-subtle: #f1f5f9;
+  --ps-canvas-desk: #e5e7eb;
+  --ps-border: #e2e8f0;
+  --ps-text: #0f172a;
+  --ps-text-muted: #64748b;
+  --ps-accent: #2563eb;
+  --ps-accent-hover: #1d4ed8;
+}
+
+.dark {
+  --ps-bg: #0f1218;
+  --ps-surface: #171b23;
+  --ps-surface-subtle: #1f2430;
+  --ps-canvas-desk: #0d1016;
+  --ps-border: #2a3140;
+  --ps-text: #f1f5f9;
+  --ps-text-muted: #94a3b8;
+  --ps-accent: #3b82f6;
+  --ps-accent-hover: #2563eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--ps-bg);
+  color: var(--ps-text);
+  font-family: 'Vazirmatn', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, sans-serif;
+  overflow: hidden;
+}
+
+/* Refined thin desktop scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.7);
+}
+
+.ps-paper-shadow {
+  box-shadow:
+    0 1px 3px rgba(15, 23, 42, 0.1),
+    0 12px 32px rgba(15, 23, 42, 0.12);
+}
+
+.dark .ps-paper-shadow {
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.45),
+    0 18px 44px rgba(0, 0, 0, 0.55);
+}
+
+/* Subtle dot pattern for canvas desk */
+.ps-desk-bg {
+  background-color: var(--ps-canvas-desk);
+  background-image: radial-gradient(rgba(100, 116, 139, 0.16) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.dark .ps-desk-bg {
+  background-color: var(--ps-canvas-desk);
+  background-image: radial-gradient(rgba(148, 163, 184, 0.11) 1px, transparent 1px);
+  background-size: 18px 18px;
+}

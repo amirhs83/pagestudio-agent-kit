@@ -1,0 +1,17 @@
+{
+  "name": "pagestudio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PageStudio — Professional, Local-First, Editable Multi-Page Document & PDF Design Studio",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:frontend": "npm.cmd --prefix frontend run dev",
+    "dev:backend": "backend\\.venv\\Scripts\\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8765 --reload",
+    "build": "npm.cmd --prefix frontend run build",
+    "start": "backend\\.venv\\Scripts\\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8765",
+    "test": "node scripts/run-tests.mjs",
+    "test:backend": "backend\\.venv\\Scripts\\python.exe -m pytest tests -v",
+    "test:frontend": "npm.cmd --prefix frontend run test",
+    "typecheck": "npm.cmd --prefix frontend run typecheck"
+  }
+}

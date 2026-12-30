@@ -1,0 +1,44 @@
+# Python / Virtual Environments
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local runtime data, generated outputs & working scratch files
+data/
+outputs/
+output/
+tmp/
+page_reconstructor/work/
+
+# Generated regression sample binaries (recreated automatically by samples/generate_samples.py & tests)
+samples/*.pdf
+samples/*.docx
+samples/*.png
+samples/*.txt
+
+# Personal one-off local experiment scripts (keep repo clean & free of local machine paths)
+scripts/build_bimenews_3pages.py
+scripts/build_the_week_page6.py
+scripts/build_reinsurance_fa.py
+scripts/finish_bimenews.py
+scripts/bime_persian_fonts.py
+scripts/bime_fa_composition.py
+scripts/bimenews_8_10.json
+scripts/bimenews_reinsurance_fa.txt
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

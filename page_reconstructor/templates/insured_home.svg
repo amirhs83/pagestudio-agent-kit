@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328 256">
+  <title>Home and flood protection</title>
+  <g transform="translate(2 3)">
+    <ellipse cx="146" cy="185" rx="134" ry="60" fill="#e6e9ef"/>
+    <ellipse cx="146" cy="182" rx="128" ry="58" fill="#cad1e1"/>
+    <ellipse cx="146" cy="178" rx="125" ry="56" fill="#303d61"/>
+    <ellipse cx="146" cy="172" rx="125" ry="56" fill="#55658d"/>
+    <path d="m43 163 97-40 103 43-99 47Z" fill="#283754"/>
+    <path d="m40 157 96-39 104 42-98 44Z" fill="#89b8d1"/>
+    <g stroke="#cae5ee" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="m72 157-8 3 9 4-8 3m20 3 8 3-7 3m19 3 7 3-6 3m18-3 7 3-5 3m26-1 7 3-7 3"/>
+    </g>
+    <path d="M74 102v48l71 29v-71l-39-33Z" fill="#f9fcfe"/>
+    <path d="m145 108 74-27v65l-74 33Z" fill="#a1b4d0"/>
+    <path d="M75 146l70 28v6l-70-29z" fill="#d3dce8"/>
+    <path d="m145 174 74-33v6l-74 33z" fill="#6a84aa"/>
+    <path d="m92 102 18 7v42l-18-7z" fill="#304565"/>
+    <path d="m95 105 12 5v40l-12-5z" fill="#496389"/>
+    <circle cx="104" cy="131" r="1.7" fill="#ffcf50"/>
+    <path d="m84 155 12-5 17 7-11 6z" fill="#eef3fc"/>
+    <path d="m84 155 18 8v5l-18-8z" fill="#9baec6"/>
+    <path d="m102 163 11-6v4l-11 7z" fill="#5a709a"/>
+    <path d="m119 123 17 7v20l-17-6z" fill="#263b65"/>
+    <path d="m122 127 11 5v14l-11-4z" fill="#f9b20c"/>
+    <path d="m156 123 16-7v21l-16 7zm26-11 16-7v20l-16 7z" fill="#fff"/>
+    <path d="m158 124 12-5v16l-12 5zm26-11 12-5v15l-12 5z" fill="#32496e"/>
+    <path d="m59 110 39-81 78-26 55 84-82 34-48-62-32 55z" fill="#152440"/>
+    <path d="m98 29 78-26 55 80-82 32z" fill="#305487"/>
+    <path d="m59 105 39-76 51 86v9L99 46l-40 67z" fill="#718aab"/>
+    <path d="m149 115 82-32v8l-82 33z" fill="#10233f"/>
+    <g fill="none" stroke-width="2" stroke="#4a71a2">
+      <path d="m108 46 79-27m-68 44 78-28m-68 46 79-30m-68 47 79-31"/>
+    </g>
+    <path d="m185 53 25-10v11l-25 10zm10 16 24-10v10l-24 10z" fill="#10233f"/>
+    <path d="m152 29 13 9V15l-13-6Z" fill="#edf4fd"/>
+    <path d="m165 38 11-5V11l-11 4Z" fill="#a7bcd7"/>
+    <path d="m150 9 14-4 14 6-13 5z" fill="#6e89ab"/>
+    <path d="M213 99c18 2 40-9 51-24l12 5c8 10 19 14 32 14v40c0 36-19 60-47 79l-13-5c-22-10-35-30-35-60Z" fill="#142944"/>
+    <path d="M213 99c18 2 40-9 51-24l12 5-50 26Z" fill="#ffe29a"/>
+    <path d="M226 105c19 1 39-12 50-25 9 9 21 15 34 14v39c0 35-19 62-49 80-23-11-35-30-35-59Z" fill="#e9a81b"/>
+    <path d="M233 112c16-2 29-9 42-22 8 7 18 11 28 11v33c0 28-16 53-42 70-19-11-28-28-28-52Z" fill="#097863"/>
+    <path d="M233 112c16-2 29-9 42-22l-14 114c-19-11-28-28-28-52Z" fill="#0e9983"/>
+    <path d="m248 149 13 13 28-40" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
